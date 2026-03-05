@@ -8,7 +8,6 @@ class TelaInicial extends StatelessWidget {
     return Scaffold(
       body: Stack(
         children: [
-          // Background
           Image.asset(
             'assets/images/GATONOMIA(3).png',
             width: double.infinity,
@@ -37,7 +36,6 @@ class TelaInicial extends StatelessWidget {
 
               const Spacer(),
 
-              // Botão COMEÇAR
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 40),
                 child: SizedBox(
