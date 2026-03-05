@@ -121,8 +121,7 @@ class _HomeWidgetState extends State<HomeWidget> {
               ),
 
               const SizedBox(height: 24),
-
-              // ⚡ SERVIÇOS RÁPIDOS
+              
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 20),
                 child: Align(
